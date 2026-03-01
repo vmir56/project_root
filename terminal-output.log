@@ -1,0 +1,379 @@
+/usr/bin/python3 /Users/v.ant/project_root/scripts/GoDz12-1.py
+(base) v.ant@Mac4Job / % /usr/bin/python3 /Users/v.ant/project_root/scripts/GoDz12-1.py
+/Users/v.ant/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+📦 Пакет myLibs загружен. Доступно функций: 51
+📋 Функции: ['Any', 'DEBUG', 'Dict', 'List', 'Optional', 'Path', 'SchemaError', 'Union', 'VERSION', 'ValidationError', 'asdict', 'chardet', 'codecs', 'dataclass', 'datetime', 'inspect', 'json', 'jsonschema', 'logging', 'os', 'random', 'requests', 'subprocess', 'sys', 'validate', 'zipfile', 'BackupCreator', 'BackupRestore', 'common', 'create_directories', 'create_random_files', 'create_summary_log', 'create_text_files', 'detect_encoding', 'hmDir', 'home', 'insLogger', 'log_dir', 'log_directory_contents', 'logger', 'output_dir', 'process_files', 'processed_dir', 'raw_dir', 'read_file_safe', 'swap_case', 'FileInfo', 'FileInfoCollector', 'JSONValidator', 'print_summary', 'serialize_to_json']
+
+============================================================
+🚀 ЗАПУСК СКРИПТА СОЗДАНИЯ ФАЙЛОВ И ДИРЕКТОРИЙ
+============================================================
+
+[LINE:22]# INFO     [2026-03-01 05:21:56,446]  Выполняется: create_directories
+[LINE:36]# INFO     [2026-03-01 05:21:56,446]  Директория создана: /Users/v.ant/project_root/data/raw
+[LINE:41]# INFO     [2026-03-01 05:21:56,446]  Директория создана: /Users/v.ant/project_root/data/processed
+[LINE:46]# INFO     [2026-03-01 05:21:56,446]  Директория создана: /Users/v.ant/project_root/outputs
+[LINE:51]# INFO     [2026-03-01 05:21:56,446]  Директория создана: /Users/v.ant/project_root/backups
+[LINE:24]# INFO     [2026-03-01 05:21:56,446]  Завершилось исполнение: create_directories
+{'rawDir': '/Users/v.ant/project_root/data/raw', 'procDir': '/Users/v.ant/project_root/data/processed', 'outDir': '/Users/v.ant/project_root/outputs', 'bkupDir': '/Users/v.ant/project_root/backups'}
+[LINE:160]# INFO     [2026-03-01 05:21:56,446]  Файл создан: russian_utf8.txt (кодировка: utf-8, размер: 354 байт)
+[LINE:160]# INFO     [2026-03-01 05:21:56,446]  Файл создан: english_utf8.txt (кодировка: utf-8, размер: 186 байт)
+[LINE:160]# INFO     [2026-03-01 05:21:56,446]  Файл создан: german_utf8.txt (кодировка: utf-8, размер: 184 байт)
+[LINE:160]# INFO     [2026-03-01 05:21:56,446]  Файл создан: french_utf8.txt (кодировка: utf-8, размер: 209 байт)
+[LINE:160]# INFO     [2026-03-01 05:21:56,446]  Файл создан: mixed_utf8.txt (кодировка: utf-8, размер: 261 байт)
+[LINE:160]# INFO     [2026-03-01 05:21:56,447]  Файл создан: spanish_utf8.txt (кодировка: utf-8, размер: 233 байт)
+[LINE:160]# INFO     [2026-03-01 05:21:56,447]  Файл создан: chinese_utf8.txt (кодировка: utf-8, размер: 220 байт)
+[LINE:160]# INFO     [2026-03-01 05:21:56,447]  Файл создан: japanese_utf8.txt (кодировка: utf-8, размер: 316 байт)
+[LINE:29]# INFO     [2026-03-01 05:21:56,447]  Файл создан: /Users/v.ant/project_root/data/raw/iso8859-1.txt (кодировка: iso-8859-1)
+[LINE:205]# INFO     [2026-03-01 05:21:56,447]  Случайный файл создан: random_1_english.txt (кодировка: utf-8)
+[LINE:205]# INFO     [2026-03-01 05:21:56,447]  Случайный файл создан: random_2_русский.txt (кодировка: utf-8)
+[LINE:205]# INFO     [2026-03-01 05:21:56,447]  Случайный файл создан: random_3_english.txt (кодировка: utf-8)
+[LINE:205]# INFO     [2026-03-01 05:21:56,447]  Случайный файл создан: random_4_日本語.txt (кодировка: utf-8)
+[LINE:205]# INFO     [2026-03-01 05:21:56,447]  Случайный файл создан: random_5_русский.txt (кодировка: utf-8)
+[LINE:237]# INFO     [2026-03-01 05:21:56,448]  Содержимое директории записано в /Users/v.ant/project_root/logs/directory_contents.log
+[LINE:265]# INFO     [2026-03-01 05:21:56,448]  Итоговый отчёт сохранён в /Users/v.ant/project_root/logs/summary.log
+============================================================
+🚀 ПРОЦЕССОР ФАЙЛОВ: ЧТЕНИЕ, ПРЕОБРАЗОВАНИЕ, СЕРИАЛИЗАЦИЯ
+============================================================
+
+🔄 ОБРАБОТКА ФАЙЛОВ:
+
+  [1] Обработка: random_5_русский.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 583 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: random_5_русский_processed.txt (размер: 583 байт)
+
+  [2] Обработка: random_2_русский.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 583 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: random_2_русский_processed.txt (размер: 583 байт)
+
+  [3] Обработка: random_3_english.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 540 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: random_3_english_processed.txt (размер: 540 байт)
+
+  [4] Обработка: english_utf8.txt
+    Определена кодировка: ascii (уверенность: 1.00)
+    Исходный размер: 186 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: english_utf8_processed.txt (размер: 186 байт)
+
+  [5] Обработка: mixed_utf8.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 261 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: mixed_utf8_processed.txt (размер: 261 байт)
+
+  [6] Обработка: japanese_utf8.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 316 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: japanese_utf8_processed.txt (размер: 316 байт)
+
+  [7] Обработка: random_4_日本語.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 566 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: random_4_日本語_processed.txt (размер: 566 байт)
+
+  [8] Обработка: french_utf8.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 209 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: french_utf8_processed.txt (размер: 209 байт)
+
+  [9] Обработка: chinese_utf8.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 220 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: chinese_utf8_processed.txt (размер: 220 байт)
+
+  [10] Обработка: german_utf8.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 184 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: german_utf8_processed.txt (размер: 184 байт)
+
+  [11] Обработка: russian_utf8.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 354 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: russian_utf8_processed.txt (размер: 354 байт)
+
+  [12] Обработка: spanish_utf8.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 233 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: spanish_utf8_processed.txt (размер: 233 байт)
+
+  [13] Обработка: iso8859-1.txt
+    Определена кодировка: ascii (уверенность: 1.00)
+    Исходный размер: 26 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: iso8859-1_processed.txt (размер: 26 байт)
+
+  [14] Обработка: random_1_english.txt
+    Определена кодировка: utf-8 (уверенность: 0.99)
+    Исходный размер: 540 байт
+    Последнее изменение: 2026-03-01 05:21:56
+    ✅ Сохранён: random_1_english_processed.txt (размер: 540 байт)
+
+📦 СЕРИАЛИЗАЦИЯ В JSON:
+  ✅ JSON-файл создан: /Users/v.ant/project_root/outputs/processed_data.json
+     Размер: 14431 байт
+     Содержит информацию о 14 файлах
+
+============================================================
+📊 ИТОГОВАЯ СВОДКА
+============================================================
+
+✅ Обработано файлов: 14
+
+📄 Обработанные файлы:
+  1. random_5_русский.txt → random_5_русский_processed.txt
+     Размер: 583 → 583 байт
+     Кодировка: utf-8
+  2. random_2_русский.txt → random_2_русский_processed.txt
+     Размер: 583 → 583 байт
+     Кодировка: utf-8
+  3. random_3_english.txt → random_3_english_processed.txt
+     Размер: 540 → 540 байт
+     Кодировка: utf-8
+  4. english_utf8.txt → english_utf8_processed.txt
+     Размер: 186 → 186 байт
+     Кодировка: ascii
+  5. mixed_utf8.txt → mixed_utf8_processed.txt
+     Размер: 261 → 261 байт
+     Кодировка: utf-8
+  6. japanese_utf8.txt → japanese_utf8_processed.txt
+     Размер: 316 → 316 байт
+     Кодировка: utf-8
+  7. random_4_日本語.txt → random_4_日本語_processed.txt
+     Размер: 566 → 566 байт
+     Кодировка: utf-8
+  8. french_utf8.txt → french_utf8_processed.txt
+     Размер: 209 → 209 байт
+     Кодировка: utf-8
+  9. chinese_utf8.txt → chinese_utf8_processed.txt
+     Размер: 220 → 220 байт
+     Кодировка: utf-8
+  10. german_utf8.txt → german_utf8_processed.txt
+     Размер: 184 → 184 байт
+     Кодировка: utf-8
+  11. russian_utf8.txt → russian_utf8_processed.txt
+     Размер: 354 → 354 байт
+     Кодировка: utf-8
+  12. spanish_utf8.txt → spanish_utf8_processed.txt
+     Размер: 233 → 233 байт
+     Кодировка: utf-8
+  13. iso8859-1.txt → iso8859-1_processed.txt
+     Размер: 26 → 26 байт
+     Кодировка: ascii
+  14. random_1_english.txt → random_1_english_processed.txt
+     Размер: 540 → 540 байт
+     Кодировка: utf-8
+
+📦 JSON-файл: /Users/v.ant/project_root/outputs/processed_data.json
+
+🔍 Пример первого файла в JSON:
+  Имя: random_5_русский_processed.txt
+  Исходный текст (начало): Это случайный файл на русском языке.
+Этот файл создан автоматически.
+Дата создания: 2026-03-01 05:21:56
+Случайное число: 504
+Кодировка: utf-8
+Язык: русский
+
+Специальные символы для теста:
+• Французски...
+  Преобразованный текст (начало): эТО СЛУЧАЙНЫЙ ФАЙЛ НА РУССКОМ ЯЗЫКЕ.
+эТОТ ФАЙЛ СОЗДАН АВТОМАТИЧЕСКИ.
+дАТА СОЗДАНИЯ: 2026-03-01 05:21:56
+сЛУЧАЙНОЕ ЧИСЛО: 504
+кОДИРОВКА: UTF-8
+яЗЫК: РУССКИЙ
+
+сПЕЦИАЛЬНЫЕ СИМВОЛЫ ДЛЯ ТЕСТА:
+• фРАНЦУЗСКИ...
+
+============================================================
+✅ СКРИПТ УСПЕШНО ВЫПОЛНЕН
+============================================================
+
+📄 Лог-файлы находятся в /Users/v.ant/project_root/logs
+   • script.log - основной лог выполнения
+   • directory_contents.log - детальное содержимое raw/
+   • summary.log - итоговый отчёт
+(base) v.ant@Mac4Job / % /usr/bin/python3 /Users/v.ant/project_root/scripts/bkUp.py
+/Users/v.ant/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+📦 Пакет myLibs загружен. Доступно функций: 51
+📋 Функции: ['Any', 'DEBUG', 'Dict', 'List', 'Optional', 'Path', 'SchemaError', 'Union', 'VERSION', 'ValidationError', 'asdict', 'chardet', 'codecs', 'dataclass', 'datetime', 'inspect', 'json', 'jsonschema', 'logging', 'os', 'random', 'requests', 'subprocess', 'sys', 'validate', 'zipfile', 'BackupCreator', 'BackupRestore', 'common', 'create_directories', 'create_random_files', 'create_summary_log', 'create_text_files', 'detect_encoding', 'hmDir', 'home', 'insLogger', 'log_dir', 'log_directory_contents', 'logger', 'output_dir', 'process_files', 'processed_dir', 'raw_dir', 'read_file_safe', 'swap_case', 'FileInfo', 'FileInfoCollector', 'JSONValidator', 'print_summary', 'serialize_to_json']
+============================================================
+🚀 СОЗДАНИЕ РЕЗЕРВНОЙ КОПИИ
+============================================================
+📁 Источник: /Users/v.ant/project_root/data
+📁 Бэкапы: /Users/v.ant/project_root/backups
+
+📦 Создание архива: /Users/v.ant/project_root/backups/backup_20260301.zip
+   Найдено файлов: 29
+   ➕ Добавлен: data/.DS_Store (8196 байт)
+   ➕ Добавлен: data/processed/random_1_english_processed.txt (540 байт)
+   ➕ Добавлен: data/processed/random_3_english_processed.txt (540 байт)
+   ➕ Добавлен: data/processed/japanese_utf8_processed.txt (316 байт)
+   ➕ Добавлен: data/processed/french_utf8_processed.txt (209 байт)
+   ➕ Добавлен: data/processed/english_utf8_processed.txt (186 байт)
+   ➕ Добавлен: data/processed/german_utf8_processed.txt (184 байт)
+   ➕ Добавлен: data/processed/random_4_日本語_processed.txt (566 байт)
+   ➕ Добавлен: data/processed/random_5_русский_processed.txt (583 байт)
+   ➕ Добавлен: data/processed/chinese_utf8_processed.txt (220 байт)
+   ➕ Добавлен: data/processed/random_2_русский_processed.txt (583 байт)
+   ➕ Добавлен: data/processed/mixed_utf8_processed.txt (261 байт)
+   ➕ Добавлен: data/processed/russian_utf8_processed.txt (354 байт)
+   ➕ Добавлен: data/processed/spanish_utf8_processed.txt (233 байт)
+   ➕ Добавлен: data/processed/iso8859-1_processed.txt (26 байт)
+   ➕ Добавлен: data/raw/random_5_русский.txt (583 байт)
+   ➕ Добавлен: data/raw/random_2_русский.txt (583 байт)
+   ➕ Добавлен: data/raw/random_3_english.txt (540 байт)
+   ➕ Добавлен: data/raw/english_utf8.txt (186 байт)
+   ➕ Добавлен: data/raw/mixed_utf8.txt (261 байт)
+   ➕ Добавлен: data/raw/japanese_utf8.txt (316 байт)
+   ➕ Добавлен: data/raw/random_4_日本語.txt (566 байт)
+   ➕ Добавлен: data/raw/french_utf8.txt (209 байт)
+   ➕ Добавлен: data/raw/chinese_utf8.txt (220 байт)
+   ➕ Добавлен: data/raw/german_utf8.txt (184 байт)
+   ➕ Добавлен: data/raw/russian_utf8.txt (354 байт)
+   ➕ Добавлен: data/raw/spanish_utf8.txt (233 байт)
+   ➕ Добавлен: data/raw/iso8859-1.txt (26 байт)
+   ➕ Добавлен: data/raw/random_1_english.txt (540 байт)
+
+✅ Архив создан успешно!
+   📍 Путь: /Users/v.ant/project_root/backups/backup_20260301.zip
+   📊 Размер архива: 11786 байт (0.01 MB)
+   📦 Сжато 29 файлов, общий размер: 17798 байт (0.02 MB)
+
+📋 Все бэкапы в директории:
+   1. backup_20260301.zip (0.01 MB)
+
+============================================================
+✅ РАБОТА ЗАВЕРШЕНА
+============================================================
+(base) v.ant@Mac4Job / % /usr/bin/python3 /Users/v.ant/project_root/scripts/restore.py
+/Users/v.ant/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+📦 Пакет myLibs загружен. Доступно функций: 51
+📋 Функции: ['Any', 'DEBUG', 'Dict', 'List', 'Optional', 'Path', 'SchemaError', 'Union', 'VERSION', 'ValidationError', 'asdict', 'chardet', 'codecs', 'dataclass', 'datetime', 'inspect', 'json', 'jsonschema', 'logging', 'os', 'random', 'requests', 'subprocess', 'sys', 'validate', 'zipfile', 'BackupCreator', 'BackupRestore', 'common', 'create_directories', 'create_random_files', 'create_summary_log', 'create_text_files', 'detect_encoding', 'hmDir', 'home', 'insLogger', 'log_dir', 'log_directory_contents', 'logger', 'output_dir', 'process_files', 'processed_dir', 'raw_dir', 'read_file_safe', 'swap_case', 'FileInfo', 'FileInfoCollector', 'JSONValidator', 'print_summary', 'serialize_to_json']
+============================================================
+🚀 ВОССТАНОВЛЕНИЕ ИЗ РЕЗЕРВНОЙ КОПИИ
+============================================================
+📁 Источник: /Users/v.ant/project_root/data
+📁 Бэкапы: /Users/v.ant/project_root/backups
+
+📦 Создание архива: /Users/v.ant/project_root/backups/backup_20260301.zip
+   Найдено файлов: 29
+   ➕ Добавлен: data/.DS_Store (8196 байт)
+   ➕ Добавлен: data/processed/random_1_english_processed.txt (540 байт)
+   ➕ Добавлен: data/processed/random_3_english_processed.txt (540 байт)
+   ➕ Добавлен: data/processed/japanese_utf8_processed.txt (316 байт)
+   ➕ Добавлен: data/processed/french_utf8_processed.txt (209 байт)
+   ➕ Добавлен: data/processed/english_utf8_processed.txt (186 байт)
+   ➕ Добавлен: data/processed/german_utf8_processed.txt (184 байт)
+   ➕ Добавлен: data/processed/random_4_日本語_processed.txt (566 байт)
+   ➕ Добавлен: data/processed/random_5_русский_processed.txt (583 байт)
+   ➕ Добавлен: data/processed/chinese_utf8_processed.txt (220 байт)
+   ➕ Добавлен: data/processed/random_2_русский_processed.txt (583 байт)
+   ➕ Добавлен: data/processed/mixed_utf8_processed.txt (261 байт)
+   ➕ Добавлен: data/processed/russian_utf8_processed.txt (354 байт)
+   ➕ Добавлен: data/processed/spanish_utf8_processed.txt (233 байт)
+   ➕ Добавлен: data/processed/iso8859-1_processed.txt (26 байт)
+   ➕ Добавлен: data/raw/random_5_русский.txt (583 байт)
+   ➕ Добавлен: data/raw/random_2_русский.txt (583 байт)
+   ➕ Добавлен: data/raw/random_3_english.txt (540 байт)
+   ➕ Добавлен: data/raw/english_utf8.txt (186 байт)
+   ➕ Добавлен: data/raw/mixed_utf8.txt (261 байт)
+   ➕ Добавлен: data/raw/japanese_utf8.txt (316 байт)
+   ➕ Добавлен: data/raw/random_4_日本語.txt (566 байт)
+   ➕ Добавлен: data/raw/french_utf8.txt (209 байт)
+   ➕ Добавлен: data/raw/chinese_utf8.txt (220 байт)
+   ➕ Добавлен: data/raw/german_utf8.txt (184 байт)
+   ➕ Добавлен: data/raw/russian_utf8.txt (354 байт)
+   ➕ Добавлен: data/raw/spanish_utf8.txt (233 байт)
+   ➕ Добавлен: data/raw/iso8859-1.txt (26 байт)
+   ➕ Добавлен: data/raw/random_1_english.txt (540 байт)
+
+✅ Архив создан успешно!
+   📍 Путь: /Users/v.ant/project_root/backups/backup_20260301.zip
+   📊 Размер архива: 11786 байт (0.01 MB)
+   📦 Сжато 29 файлов, общий размер: 17798 байт (0.02 MB)
+
+📋 Все бэкапы в директории:
+   1. backup_20260301.zip (0.01 MB)
+
+============================================================
+✅ РАБОТА ЗАВЕРШЕНА
+============================================================
+(base) v.ant@Mac4Job / % /usr/bin/python3 /Users/v.ant/project_root/scripts/Serialize.py
+/Users/v.ant/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+📦 Пакет myLibs загружен. Доступно функций: 51
+📋 Функции: ['Any', 'DEBUG', 'Dict', 'List', 'Optional', 'Path', 'SchemaError', 'Union', 'VERSION', 'ValidationError', 'asdict', 'chardet', 'codecs', 'dataclass', 'datetime', 'inspect', 'json', 'jsonschema', 'logging', 'os', 'random', 'requests', 'subprocess', 'sys', 'validate', 'zipfile', 'BackupCreator', 'BackupRestore', 'common', 'create_directories', 'create_random_files', 'create_summary_log', 'create_text_files', 'detect_encoding', 'hmDir', 'home', 'insLogger', 'log_dir', 'log_directory_contents', 'logger', 'output_dir', 'process_files', 'processed_dir', 'raw_dir', 'read_file_safe', 'swap_case', 'FileInfo', 'FileInfoCollector', 'JSONValidator', 'print_summary', 'serialize_to_json']
+============================================================
+🚀 СЕРИАЛИЗАЦИЯ ИНФОРМАЦИИ О ФАЙЛАХ
+============================================================
+
+📂 Сканирование /Users/v.ant/project_root/data/processed...
+   📄 random_1_english_processed.txt - 540 байт
+   📄 random_3_english_processed.txt - 540 байт
+   📄 japanese_utf8_processed.txt - 316 байт
+   📄 french_utf8_processed.txt - 209 байт
+   📄 english_utf8_processed.txt - 186 байт
+   📄 german_utf8_processed.txt - 184 байт
+   📄 random_4_日本語_processed.txt - 566 байт
+   📄 random_5_русский_processed.txt - 583 байт
+   📄 chinese_utf8_processed.txt - 220 байт
+   📄 random_2_русский_processed.txt - 583 байт
+   📄 mixed_utf8_processed.txt - 261 байт
+   📄 russian_utf8_processed.txt - 354 байт
+   📄 spanish_utf8_processed.txt - 233 байт
+   📄 iso8859-1_processed.txt - 26 байт
+
+📊 Найдено файлов: 14
+   Общий размер: 4801 байт
+
+✅ Данные сохранены в /Users/v.ant/project_root/file_info.json
+
+🔄 Проверка десериализации...
+
+📋 Загружено 14 файлов из /Users/v.ant/project_root/file_info.json
+   📁 Исходная директория: /Users/v.ant/project_root/data/processed
+   🕐 Создано: 2026-03-01T05:26:51.409842
+✅ Все файлы успешно восстановлены и соответствуют оригиналу
+
+📋 Пример первых 3 файлов:
+
+   1. random_1_english_processed.txt
+      Путь: /Users/v.ant/project_root/data/processed/random_1_english_processed.txt
+      Размер: 540 байт
+      Создан: 2026-03-01T05:21:56.454555
+      Изменён: 2026-03-01T05:21:56.454555
+
+   2. random_3_english_processed.txt
+      Путь: /Users/v.ant/project_root/data/processed/random_3_english_processed.txt
+      Размер: 540 байт
+      Создан: 2026-03-01T05:21:56.450163
+      Изменён: 2026-03-01T05:21:56.450163
+
+   3. japanese_utf8_processed.txt
+      Путь: /Users/v.ant/project_root/data/processed/japanese_utf8_processed.txt
+      Размер: 316 байт
+      Создан: 2026-03-01T05:21:56.451341
+      Изменён: 2026-03-01T05:21:56.451341
+
+============================================================
+✅ РАБОТА ЗАВЕРШЕНА
+============================================================
+(base) v.ant@Mac4Job / % 
