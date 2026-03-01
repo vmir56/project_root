@@ -1,0 +1,6 @@
+Bonjour, le monde!
+Ce fichier est en français avec l'encodage UTF-8.
+Accents: é, è, ê, ë, ç, à, ù.
+Ligne avec des chiffres: 1234567890
+Ligne avec des caractères spéciaux: !@#$%^&*()_+
+Bonne journée!

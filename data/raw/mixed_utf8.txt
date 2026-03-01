@@ -1,0 +1,6 @@
+Привет, world!
+Это смешанный файл в кодировке UTF-8.
+Here are both English and Russian words: программирование, automation.
+Numbers: 1234567890
+Special: !@#$%^&*()_+
+Кодировки - это интересно!

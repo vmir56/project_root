@@ -1,0 +1,6 @@
+Hello, world!
+This is an English text file in UTF-8 encoding.
+Python is awesome for automation tasks.
+Line with numbers: 1234567890
+Line with special chars: !@#$%^&*()_+
+Have a nice day!

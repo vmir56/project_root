@@ -1,0 +1,6 @@
+¡Hola, mundo!
+Este archivo está en español con codificación UTF-8.
+Aquí hay letras especiales: ñ, á, é, í, ó, ú, ü.
+Línea con números: 1234567890
+Línea con caracteres especiales: !@#$%^&*()_+
+¡Que tengas un buen día!

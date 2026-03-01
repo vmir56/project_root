@@ -1,0 +1,6 @@
+Hallo, Welt!
+Diese Datei ist auf Deutsch in UTF-8-Kodierung.
+Hier gibt es Umlaute: ä, ö, ü, ß.
+Zeile mit Zahlen: 1234567890
+Zeile mit Sonderzeichen: !@#$%^&*()_+
+Schönen Tag noch!

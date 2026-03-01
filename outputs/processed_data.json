@@ -1,0 +1,146 @@
+{
+  "generated": "2026-03-01T05:21:56.454577",
+  "total_files": 14,
+  "files": [
+    {
+      "file_name": "random_5_русский_processed.txt",
+      "original_name": "random_5_русский.txt",
+      "original_encoding": "utf-8",
+      "original_text": "Это случайный файл на русском языке.\nЭтот файл создан автоматически.\nДата создания: 2026-03-01 05:21:56\nСлучайное число: 504\nКодировка: utf-8\nЯзык: русский\n\nСпециальные символы для теста:\n• Французский: é è ê ë ç à ù\n• Немецкий: ä ö ü ß\n• Испанский: ñ á é í ó ú ü\n• Русский: й ц у к е н г ш щ з х ъ\n• Китайский: 你 好 世 界\n• Японский: こ ん に ち は\n",
+      "transformed_text": "эТО СЛУЧАЙНЫЙ ФАЙЛ НА РУССКОМ ЯЗЫКЕ.\nэТОТ ФАЙЛ СОЗДАН АВТОМАТИЧЕСКИ.\nдАТА СОЗДАНИЯ: 2026-03-01 05:21:56\nсЛУЧАЙНОЕ ЧИСЛО: 504\nкОДИРОВКА: UTF-8\nяЗЫК: РУССКИЙ\n\nсПЕЦИАЛЬНЫЕ СИМВОЛЫ ДЛЯ ТЕСТА:\n• фРАНЦУЗСКИЙ: É È Ê Ë Ç À Ù\n• нЕМЕЦКИЙ: Ä Ö Ü SS\n• иСПАНСКИЙ: Ñ Á É Í Ó Ú Ü\n• рУССКИЙ: Й Ц У К Е Н Г Ш Щ З Х Ъ\n• кИТАЙСКИЙ: 你 好 世 界\n• яПОНСКИЙ: こ ん に ち は\n",
+      "original_size_bytes": 583,
+      "processed_size_bytes": 583,
+      "last_modified": "2026-03-01T05:21:56.447809"
+    },
+    {
+      "file_name": "random_2_русский_processed.txt",
+      "original_name": "random_2_русский.txt",
+      "original_encoding": "utf-8",
+      "original_text": "Это случайный файл на русском языке.\nЭтот файл создан автоматически.\nДата создания: 2026-03-01 05:21:56\nСлучайное число: 517\nКодировка: utf-8\nЯзык: русский\n\nСпециальные символы для теста:\n• Французский: é è ê ë ç à ù\n• Немецкий: ä ö ü ß\n• Испанский: ñ á é í ó ú ü\n• Русский: й ц у к е н г ш щ з х ъ\n• Китайский: 你 好 世 界\n• Японский: こ ん に ち は\n",
+      "transformed_text": "эТО СЛУЧАЙНЫЙ ФАЙЛ НА РУССКОМ ЯЗЫКЕ.\nэТОТ ФАЙЛ СОЗДАН АВТОМАТИЧЕСКИ.\nдАТА СОЗДАНИЯ: 2026-03-01 05:21:56\nсЛУЧАЙНОЕ ЧИСЛО: 517\nкОДИРОВКА: UTF-8\nяЗЫК: РУССКИЙ\n\nсПЕЦИАЛЬНЫЕ СИМВОЛЫ ДЛЯ ТЕСТА:\n• фРАНЦУЗСКИЙ: É È Ê Ë Ç À Ù\n• нЕМЕЦКИЙ: Ä Ö Ü SS\n• иСПАНСКИЙ: Ñ Á É Í Ó Ú Ü\n• рУССКИЙ: Й Ц У К Е Н Г Ш Щ З Х Ъ\n• кИТАЙСКИЙ: 你 好 世 界\n• яПОНСКИЙ: こ ん に ち は\n",
+      "original_size_bytes": 583,
+      "processed_size_bytes": 583,
+      "last_modified": "2026-03-01T05:21:56.447509"
+    },
+    {
+      "file_name": "random_3_english_processed.txt",
+      "original_name": "random_3_english.txt",
+      "original_encoding": "utf-8",
+      "original_text": "This is a random English file.\nЭтот файл создан автоматически.\nДата создания: 2026-03-01 05:21:56\nСлучайное число: 666\nКодировка: utf-8\nЯзык: english\n\nСпециальные символы для теста:\n• Французский: é è ê ë ç à ù\n• Немецкий: ä ö ü ß\n• Испанский: ñ á é í ó ú ü\n• Русский: й ц у к е н г ш щ з х ъ\n• Китайский: 你 好 世 界\n• Японский: こ ん に ち は\n",
+      "transformed_text": "tHIS IS A RANDOM eNGLISH FILE.\nэТОТ ФАЙЛ СОЗДАН АВТОМАТИЧЕСКИ.\nдАТА СОЗДАНИЯ: 2026-03-01 05:21:56\nсЛУЧАЙНОЕ ЧИСЛО: 666\nкОДИРОВКА: UTF-8\nяЗЫК: ENGLISH\n\nсПЕЦИАЛЬНЫЕ СИМВОЛЫ ДЛЯ ТЕСТА:\n• фРАНЦУЗСКИЙ: É È Ê Ë Ç À Ù\n• нЕМЕЦКИЙ: Ä Ö Ü SS\n• иСПАНСКИЙ: Ñ Á É Í Ó Ú Ü\n• рУССКИЙ: Й Ц У К Е Н Г Ш Щ З Х Ъ\n• кИТАЙСКИЙ: 你 好 世 界\n• яПОНСКИЙ: こ ん に ち は\n",
+      "original_size_bytes": 540,
+      "processed_size_bytes": 540,
+      "last_modified": "2026-03-01T05:21:56.447609"
+    },
+    {
+      "file_name": "english_utf8_processed.txt",
+      "original_name": "english_utf8.txt",
+      "original_encoding": "ascii",
+      "original_text": "Hello, world!\nThis is an English text file in UTF-8 encoding.\nPython is awesome for automation tasks.\nLine with numbers: 1234567890\nLine with special chars: !@#$%^&*()_+\nHave a nice day!",
+      "transformed_text": "hELLO, WORLD!\ntHIS IS AN eNGLISH TEXT FILE IN utf-8 ENCODING.\npYTHON IS AWESOME FOR AUTOMATION TASKS.\nlINE WITH NUMBERS: 1234567890\nlINE WITH SPECIAL CHARS: !@#$%^&*()_+\nhAVE A NICE DAY!",
+      "original_size_bytes": 186,
+      "processed_size_bytes": 186,
+      "last_modified": "2026-03-01T05:21:56.446672"
+    },
+    {
+      "file_name": "mixed_utf8_processed.txt",
+      "original_name": "mixed_utf8.txt",
+      "original_encoding": "utf-8",
+      "original_text": "Привет, world!\nЭто смешанный файл в кодировке UTF-8.\nHere are both English and Russian words: программирование, automation.\nNumbers: 1234567890\nSpecial: !@#$%^&*()_+\nКодировки - это интересно!",
+      "transformed_text": "пРИВЕТ, WORLD!\nэТО СМЕШАННЫЙ ФАЙЛ В КОДИРОВКЕ utf-8.\nhERE ARE BOTH eNGLISH AND rUSSIAN WORDS: ПРОГРАММИРОВАНИЕ, AUTOMATION.\nnUMBERS: 1234567890\nsPECIAL: !@#$%^&*()_+\nкОДИРОВКИ - ЭТО ИНТЕРЕСНО!",
+      "original_size_bytes": 261,
+      "processed_size_bytes": 261,
+      "last_modified": "2026-03-01T05:21:56.446949"
+    },
+    {
+      "file_name": "japanese_utf8_processed.txt",
+      "original_name": "japanese_utf8.txt",
+      "original_encoding": "utf-8",
+      "original_text": "こんにちは、世界！\nこれは日本語のファイルで、UTF-8エンコーディングを使用しています。\nここにいくつかの漢字があります：私、あなた、彼、彼女、それ。\n数字の行：1234567890\n特殊文字の行：！@＃¥％……＆*（）——+\n良い一日を！",
+      "transformed_text": "こんにちは、世界！\nこれは日本語のファイルで、utf-8エンコーディングを使用しています。\nここにいくつかの漢字があります：私、あなた、彼、彼女、それ。\n数字の行：1234567890\n特殊文字の行：！@＃¥％……＆*（）——+\n良い一日を！",
+      "original_size_bytes": 316,
+      "processed_size_bytes": 316,
+      "last_modified": "2026-03-01T05:21:56.447216"
+    },
+    {
+      "file_name": "random_4_日本語_processed.txt",
+      "original_name": "random_4_日本語.txt",
+      "original_encoding": "utf-8",
+      "original_text": "これはランダムな日本語ファイルです。\nЭтот файл создан автоматически.\nДата создания: 2026-03-01 05:21:56\nСлучайное число: 358\nКодировка: utf-8\nЯзык: 日本語\n\nСпециальные символы для теста:\n• Французский: é è ê ë ç à ù\n• Немецкий: ä ö ü ß\n• Испанский: ñ á é í ó ú ü\n• Русский: й ц у к е н г ш щ з х ъ\n• Китайский: 你 好 世 界\n• Японский: こ ん に ち は\n",
+      "transformed_text": "これはランダムな日本語ファイルです。\nэТОТ ФАЙЛ СОЗДАН АВТОМАТИЧЕСКИ.\nдАТА СОЗДАНИЯ: 2026-03-01 05:21:56\nсЛУЧАЙНОЕ ЧИСЛО: 358\nкОДИРОВКА: UTF-8\nяЗЫК: 日本語\n\nсПЕЦИАЛЬНЫЕ СИМВОЛЫ ДЛЯ ТЕСТА:\n• фРАНЦУЗСКИЙ: É È Ê Ë Ç À Ù\n• нЕМЕЦКИЙ: Ä Ö Ü SS\n• иСПАНСКИЙ: Ñ Á É Í Ó Ú Ü\n• рУССКИЙ: Й Ц У К Е Н Г Ш Щ З Х Ъ\n• кИТАЙСКИЙ: 你 好 世 界\n• яПОНСКИЙ: こ ん に ち は\n",
+      "original_size_bytes": 566,
+      "processed_size_bytes": 566,
+      "last_modified": "2026-03-01T05:21:56.447709"
+    },
+    {
+      "file_name": "french_utf8_processed.txt",
+      "original_name": "french_utf8.txt",
+      "original_encoding": "utf-8",
+      "original_text": "Bonjour, le monde!\nCe fichier est en français avec l'encodage UTF-8.\nAccents: é, è, ê, ë, ç, à, ù.\nLigne avec des chiffres: 1234567890\nLigne avec des caractères spéciaux: !@#$%^&*()_+\nBonne journée!",
+      "transformed_text": "bONJOUR, LE MONDE!\ncE FICHIER EST EN FRANÇAIS AVEC L'ENCODAGE utf-8.\naCCENTS: É, È, Ê, Ë, Ç, À, Ù.\nlIGNE AVEC DES CHIFFRES: 1234567890\nlIGNE AVEC DES CARACTÈRES SPÉCIAUX: !@#$%^&*()_+\nbONNE JOURNÉE!",
+      "original_size_bytes": 209,
+      "processed_size_bytes": 209,
+      "last_modified": "2026-03-01T05:21:56.446862"
+    },
+    {
+      "file_name": "chinese_utf8_processed.txt",
+      "original_name": "chinese_utf8.txt",
+      "original_encoding": "utf-8",
+      "original_text": "你好，世界！\n这是一个中文文件，使用UTF-8编码。\n这里有一些汉字：我，你，他，她，它。\n数字行：1234567890\n特殊字符行：！@＃¥％……＆*（）——+\n祝你今天愉快！",
+      "transformed_text": "你好，世界！\n这是一个中文文件，使用utf-8编码。\n这里有一些汉字：我，你，他，她，它。\n数字行：1234567890\n特殊字符行：！@＃¥％……＆*（）——+\n祝你今天愉快！",
+      "original_size_bytes": 220,
+      "processed_size_bytes": 220,
+      "last_modified": "2026-03-01T05:21:56.447129"
+    },
+    {
+      "file_name": "german_utf8_processed.txt",
+      "original_name": "german_utf8.txt",
+      "original_encoding": "utf-8",
+      "original_text": "Hallo, Welt!\nDiese Datei ist auf Deutsch in UTF-8-Kodierung.\nHier gibt es Umlaute: ä, ö, ü, ß.\nZeile mit Zahlen: 1234567890\nZeile mit Sonderzeichen: !@#$%^&*()_+\nSchönen Tag noch!",
+      "transformed_text": "hALLO, wELT!\ndIESE dATEI IST AUF dEUTSCH IN utf-8-kODIERUNG.\nhIER GIBT ES uMLAUTE: Ä, Ö, Ü, SS.\nzEILE MIT zAHLEN: 1234567890\nzEILE MIT sONDERZEICHEN: !@#$%^&*()_+\nsCHÖNEN tAG NOCH!",
+      "original_size_bytes": 184,
+      "processed_size_bytes": 184,
+      "last_modified": "2026-03-01T05:21:56.446771"
+    },
+    {
+      "file_name": "russian_utf8_processed.txt",
+      "original_name": "russian_utf8.txt",
+      "original_encoding": "utf-8",
+      "original_text": "Привет, мир!\nЭто файл на русском языке в кодировке UTF-8.\nЗдесь есть разные символы: ё, й, ы, э, ю, я.\nСтрока с числами: 1234567890\nСтрока со спецсимволами: !@#$%^&*()_+\nСегодня отличный день для программирования!",
+      "transformed_text": "пРИВЕТ, МИР!\nэТО ФАЙЛ НА РУССКОМ ЯЗЫКЕ В КОДИРОВКЕ utf-8.\nзДЕСЬ ЕСТЬ РАЗНЫЕ СИМВОЛЫ: Ё, Й, Ы, Э, Ю, Я.\nсТРОКА С ЧИСЛАМИ: 1234567890\nсТРОКА СО СПЕЦСИМВОЛАМИ: !@#$%^&*()_+\nсЕГОДНЯ ОТЛИЧНЫЙ ДЕНЬ ДЛЯ ПРОГРАММИРОВАНИЯ!",
+      "original_size_bytes": 354,
+      "processed_size_bytes": 354,
+      "last_modified": "2026-03-01T05:21:56.446515"
+    },
+    {
+      "file_name": "spanish_utf8_processed.txt",
+      "original_name": "spanish_utf8.txt",
+      "original_encoding": "utf-8",
+      "original_text": "¡Hola, mundo!\nEste archivo está en español con codificación UTF-8.\nAquí hay letras especiales: ñ, á, é, í, ó, ú, ü.\nLínea con números: 1234567890\nLínea con caracteres especiales: !@#$%^&*()_+\n¡Que tengas un buen día!",
+      "transformed_text": "¡hOLA, MUNDO!\neSTE ARCHIVO ESTÁ EN ESPAÑOL CON CODIFICACIÓN utf-8.\naQUÍ HAY LETRAS ESPECIALES: Ñ, Á, É, Í, Ó, Ú, Ü.\nlÍNEA CON NÚMEROS: 1234567890\nlÍNEA CON CARACTERES ESPECIALES: !@#$%^&*()_+\n¡qUE TENGAS UN BUEN DÍA!",
+      "original_size_bytes": 233,
+      "processed_size_bytes": 233,
+      "last_modified": "2026-03-01T05:21:56.447045"
+    },
+    {
+      "file_name": "iso8859-1_processed.txt",
+      "original_name": "iso8859-1.txt",
+      "original_encoding": "ascii",
+      "original_text": "Hello world, hello Python!",
+      "transformed_text": "hELLO WORLD, HELLO pYTHON!",
+      "original_size_bytes": 26,
+      "processed_size_bytes": 26,
+      "last_modified": "2026-03-01T05:21:56.447332"
+    },
+    {
+      "file_name": "random_1_english_processed.txt",
+      "original_name": "random_1_english.txt",
+      "original_encoding": "utf-8",
+      "original_text": "This is a random English file.\nЭтот файл создан автоматически.\nДата создания: 2026-03-01 05:21:56\nСлучайное число: 519\nКодировка: utf-8\nЯзык: english\n\nСпециальные символы для теста:\n• Французский: é è ê ë ç à ù\n• Немецкий: ä ö ü ß\n• Испанский: ñ á é í ó ú ü\n• Русский: й ц у к е н г ш щ з х ъ\n• Китайский: 你 好 世 界\n• Японский: こ ん に ち は\n",
+      "transformed_text": "tHIS IS A RANDOM eNGLISH FILE.\nэТОТ ФАЙЛ СОЗДАН АВТОМАТИЧЕСКИ.\nдАТА СОЗДАНИЯ: 2026-03-01 05:21:56\nсЛУЧАЙНОЕ ЧИСЛО: 519\nкОДИРОВКА: UTF-8\nяЗЫК: ENGLISH\n\nсПЕЦИАЛЬНЫЕ СИМВОЛЫ ДЛЯ ТЕСТА:\n• фРАНЦУЗСКИЙ: É È Ê Ë Ç À Ù\n• нЕМЕЦКИЙ: Ä Ö Ü SS\n• иСПАНСКИЙ: Ñ Á É Í Ó Ú Ü\n• рУССКИЙ: Й Ц У К Е Н Г Ш Щ З Х Ъ\n• кИТАЙСКИЙ: 你 好 世 界\n• яПОНСКИЙ: こ ん に ち は\n",
+      "original_size_bytes": 540,
+      "processed_size_bytes": 540,
+      "last_modified": "2026-03-01T05:21:56.447414"
+    }
+  ]
+}

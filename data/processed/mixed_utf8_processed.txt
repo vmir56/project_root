@@ -1,0 +1,6 @@
+пРИВЕТ, WORLD!
+эТО СМЕШАННЫЙ ФАЙЛ В КОДИРОВКЕ utf-8.
+hERE ARE BOTH eNGLISH AND rUSSIAN WORDS: ПРОГРАММИРОВАНИЕ, AUTOMATION.
+nUMBERS: 1234567890
+sPECIAL: !@#$%^&*()_+
+кОДИРОВКИ - ЭТО ИНТЕРЕСНО!

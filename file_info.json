@@ -1,0 +1,105 @@
+{
+  "generated": "2026-03-01T05:26:51.409842",
+  "source_directory": "/Users/v.ant/project_root/data/processed",
+  "total_files": 14,
+  "files": [
+    {
+      "filename": "random_1_english_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/random_1_english_processed.txt",
+      "size_bytes": 540,
+      "created": "2026-03-01T05:21:56.454555",
+      "modified": "2026-03-01T05:21:56.454555"
+    },
+    {
+      "filename": "random_3_english_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/random_3_english_processed.txt",
+      "size_bytes": 540,
+      "created": "2026-03-01T05:21:56.450163",
+      "modified": "2026-03-01T05:21:56.450163"
+    },
+    {
+      "filename": "japanese_utf8_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/japanese_utf8_processed.txt",
+      "size_bytes": 316,
+      "created": "2026-03-01T05:21:56.451341",
+      "modified": "2026-03-01T05:21:56.451341"
+    },
+    {
+      "filename": "french_utf8_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/french_utf8_processed.txt",
+      "size_bytes": 209,
+      "created": "2026-03-01T05:21:56.452285",
+      "modified": "2026-03-01T05:21:56.452285"
+    },
+    {
+      "filename": "english_utf8_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/english_utf8_processed.txt",
+      "size_bytes": 186,
+      "created": "2026-03-01T05:22:33.581467",
+      "modified": "2026-03-01T05:21:56.450487"
+    },
+    {
+      "filename": "german_utf8_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/german_utf8_processed.txt",
+      "size_bytes": 184,
+      "created": "2026-03-01T05:21:56.453007",
+      "modified": "2026-03-01T05:21:56.453007"
+    },
+    {
+      "filename": "random_4_日本語_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/random_4_日本語_processed.txt",
+      "size_bytes": 566,
+      "created": "2026-03-01T05:21:56.451928",
+      "modified": "2026-03-01T05:21:56.451928"
+    },
+    {
+      "filename": "random_5_русский_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/random_5_русский_processed.txt",
+      "size_bytes": 583,
+      "created": "2026-03-01T05:21:56.449002",
+      "modified": "2026-03-01T05:21:56.449002"
+    },
+    {
+      "filename": "chinese_utf8_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/chinese_utf8_processed.txt",
+      "size_bytes": 220,
+      "created": "2026-03-01T05:22:27.249873",
+      "modified": "2026-03-01T05:21:56.452638"
+    },
+    {
+      "filename": "random_2_русский_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/random_2_русский_processed.txt",
+      "size_bytes": 583,
+      "created": "2026-03-01T05:21:56.449594",
+      "modified": "2026-03-01T05:21:56.449594"
+    },
+    {
+      "filename": "mixed_utf8_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/mixed_utf8_processed.txt",
+      "size_bytes": 261,
+      "created": "2026-03-01T05:21:56.450917",
+      "modified": "2026-03-01T05:21:56.450917"
+    },
+    {
+      "filename": "russian_utf8_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/russian_utf8_processed.txt",
+      "size_bytes": 354,
+      "created": "2026-03-01T05:21:56.453471",
+      "modified": "2026-03-01T05:21:56.453471"
+    },
+    {
+      "filename": "spanish_utf8_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/spanish_utf8_processed.txt",
+      "size_bytes": 233,
+      "created": "2026-03-01T05:21:56.453839",
+      "modified": "2026-03-01T05:21:56.453839"
+    },
+    {
+      "filename": "iso8859-1_processed.txt",
+      "full_path": "/Users/v.ant/project_root/data/processed/iso8859-1_processed.txt",
+      "size_bytes": 26,
+      "created": "2026-03-01T05:21:56.453986",
+      "modified": "2026-03-01T05:21:56.453986"
+    }
+  ]
+}
